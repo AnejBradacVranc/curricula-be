@@ -14,7 +14,7 @@ export class AdditionalActivityAssignmentController {
   ) {}
 
   @Post()
-  async createAssignment(
+  async upsertAssignment(
     @Request() req: { user: AuthenticatedUser },
     @Body() createDto: CreateAdditionalActivityAssignmentDto,
   ): Promise<AdditionalActivityAssignmentWithRelations> {
