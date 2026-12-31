@@ -19,7 +19,7 @@ export const teacherDetailSelect = {
           programYear: {
             select: {
               numWeeks: true,
-              year: { select: { name: true } },
+              year: { select: { id: true, year: true } },
             },
           },
         },
@@ -27,11 +27,17 @@ export const teacherDetailSelect = {
       programSubject: {
         select: {
           requiredHours: true,
+          program: {
+            select: {
+              id: true,
+              name: true,
+            },
+          },
           subject: {
             select: {
               name: true,
               abbrevation: true,
-              category: { select: { name: true } },
+              category: { select: { id: true, name: true } },
             },
           },
         },
